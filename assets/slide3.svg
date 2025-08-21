@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <radialGradient id="rg3" cx="40%" cy="60%" r="60%">
+      <stop offset="0%" stop-color="#86efac" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0b1220" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#0b1220"/>
+  <circle cx="800" cy="400" r="520" fill="url(#rg3)" opacity="0.8"/>
+  <rect x="0" y="0" width="1600" height="700" fill="url(#g3)" opacity="0.1"/>
+  <text x="50%" y="50%" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial" font-size="44" text-anchor="middle">Clear Pricing • Expert Support</text>
+</svg>

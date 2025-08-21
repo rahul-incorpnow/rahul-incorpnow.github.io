@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog · IncorpNow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+  <link rel="icon" href="assets/logo.svg" />
+  <meta name="description" content="Fast company registration, GST, compliance & business services." />
+</head>
+<body>
+<div id="progress"></div>
+<button id="toTop" class="btn">↑ Top</button>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <img class="logo" src="assets/logo.svg" alt="logo"/>
+      <span>Incorp<span style="color:var(--brand)">Now</span></span>
+    </a>
+    <nav>
+      <a data-href="index.html" href="index.html">Home</a>
+      <a data-href="services.html" href="services.html">Services</a>
+      <a data-href="about.html" href="about.html">About</a>
+      <a data-href="blog.html" href="blog.html">Blog</a>
+      <a data-href="contact.html" href="contact.html" class="btn" style="padding:.55rem .9rem">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <h1 class="h1" style="font-size:2rem">Blog</h1>
+  <div class="grid grid-3">
+    <article class="card reveal"><h3>PLC vs LLP</h3><p>Which is right for your startup? A quick guide in plain English.</p><a class="btn" href="#">Read</a></article>
+    <article class="card reveal"><h3>GST Basics</h3><p>Everything a new founder needs to know about GST registration.</p><a class="btn" href="#">Read</a></article>
+    <article class="card reveal"><h3>Trademark 101</h3><p>Protect your brand early. Here’s how.</p><a class="btn" href="#">Read</a></article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="grid grid-3">
+      <div>
+        <div class="brand"><img class="logo" src="assets/logo.svg" alt="logo"/><span>Incorp<span style="color:var(--brand)">Now</span></span></div>
+        <p style="margin-top:.6rem">We make starting and running your business simple — from incorporation to ongoing compliance.</p>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <p><a href="about.html">About</a> · <a href="blog.html">Blog</a> · <a href="contact.html">Contact</a></p>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <p><a href="#">Terms</a> · <a href="#">Privacy</a></p>
+      </div>
+    </div>
+    <p style="margin-top:1rem">© <span id="year"></span> IncorpNow. All rights reserved.</p>
+    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+  </div>
+</footer>
+</body></html>
